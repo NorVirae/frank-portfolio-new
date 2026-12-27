@@ -2,14 +2,14 @@ import { type ExperienceShowcaseListItemProps } from "@/components/experience/ex
 
 export const EDUCATION: ExperienceShowcaseListItemProps[] = [
   {
-    title: "Bachelor Of Science",
+    title: "Computer Science",
     organisation: {
       name: "Madonna University",
       href: "https://www.madonnauniversity.edu.ng/",
     },
-    date: "2017-2021",
-    location: "Elele, Portharcout, Rivers State",
+    date: "2017 – 2021",
+    location: "Elele, Rivers State, Nigeria",
     description:
-      "Relevant courses included Data Structures and Algorithms, Web Design, Cloud Computing, Artificial Neural Network and Database Management.",
+      "I studied data structures and algorithms, web design, cloud computing, neural networks and database management.",
   },
 ];

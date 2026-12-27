@@ -1,3 +1,4 @@
+import { portfolioLinks } from "@/data/portfolio-links";
 import { GithubIcon, LinkedinIcon, TwitterIcon } from "@/components/icons";
 import { siteMetadata } from "@/data/siteMetaData.mjs";
 
@@ -45,10 +46,11 @@ export default function Footer() {
                 <LinkedinIcon className="h-8 w-8 text-foreground transition-colors group-hover:text-accent" />
               </a>
               <a
-                href={siteMetadata.X}
+                href={portfolioLinks.x}
                 target="_blank"
                 className="group flex items-center justify-center p-2 transition-transform hover:-translate-y-1"
-                aria-label="Twitter"
+                aria-label="X @norbertfrankmba"
+                title="X @norbertfrankmba"
               >
                 <TwitterIcon className="h-8 w-8 text-foreground transition-colors group-hover:text-accent" />
               </a>
