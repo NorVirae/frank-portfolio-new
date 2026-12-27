@@ -1,3 +1,4 @@
+import { portfolioLinks } from "@/data/portfolio-links";
 import RoboticsGallery from "@/components/robotics-gallery";
 import { roboticsMedia } from "@/data/robotics-media";
 import Link from "next/link";
@@ -251,13 +252,20 @@ export default function Home() {
               Software depth.
             </h2>
             <p>
-              Almost a decade across software and hardware development, with
-              hands-on robotics and UAV project experience at Wicrypt Labs. My
-              work culture is simple: point-blank focus.
+              I founded Blackhards Labs in Enugu to design hardware that local
+              workshops can build and repair. I draw on my software experience
+              to connect mechanical design, electronics and motion control.
             </p>
             <Link className="engineering-text-link" href="/about">
               More about me <ArrowUpRight size={17} />
-            </Link>
+            </Link>{" "}
+            <a
+              className="engineering-text-link ml-5"
+              href={portfolioLinks.cv}
+              download
+            >
+              Download CV <ArrowDown size={17} />
+            </a>
           </div>
           <div className="engineering-role">
             <span className="eyebrow">Wicrypt Labs</span>

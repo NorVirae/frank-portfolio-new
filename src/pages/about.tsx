@@ -1,3 +1,4 @@
+import { portfolioLinks } from "@/data/portfolio-links";
 import { NextSeo } from "next-seo";
 import Link from "next/link";
 import Image from "next/image";
@@ -31,8 +32,8 @@ export default function About() {
             Norbert Frank Mba
           </h1>
           <p className="mb-5 leading-8 text-muted-foreground">
-            I’m an engineer based in Enugu, Nigeria, with almost a decade across
-            software and hardware development. At Wicrypt Labs, I work on
+            I’m a robotics and software engineer based in Enugu, Nigeria, and
+            the founder of Blackhards Labs. At Wicrypt Labs, I worked on
             robotics and UAV prototypes, spanning aircraft controls, mechanical
             design, embedded electronics, computer vision, and simulation.
           </p>
@@ -59,6 +60,19 @@ export default function About() {
             >
               Software work
             </Link>
+            <a
+              className="font-semibold text-accent underline underline-offset-4"
+              href={portfolioLinks.cv}
+              download
+            >
+              Download CV
+            </a>
+            <a
+              className="font-semibold text-accent underline underline-offset-4"
+              href={portfolioLinks.x}
+            >
+              X @norbertfrankmba
+            </a>
           </div>
         </div>
       </section>

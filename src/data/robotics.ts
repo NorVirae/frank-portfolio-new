@@ -1,5 +1,33 @@
 export const roboticsProjects = [
   {
+    id: "mochaka",
+    title: "Mochaka welding arm",
+    category: "Robot design",
+    status: "WAAM simulation · Independent design",
+    kind: "arm",
+    description:
+      "I designed a six-axis arm for welding and metal 3D printing. The film starts with the wrist and joint design in Autodesk Inventor, then follows the virtual torch as it traces a carburetor spacer.",
+    details: [
+      "I discussed the frame with local welders and designed around sheet metal, double-sided joint supports and 3D-printed covers.",
+      "I used ROS 2 and RViz to visualise the wire arc additive manufacturing (WAAM) toolpath. The path leaves the central bore and four mounting holes open. Physical weld testing is still ahead.",
+    ],
+    tags: ["Mechanical CAD", "ROS 2", "RViz", "WAAM"],
+  },
+  {
+    id: "joint-motor",
+    title: "Brushless joint motor",
+    category: "Actuator development",
+    status: "Working prototype · Independent build",
+    kind: "arm",
+    description:
+      "My first test produced vibration and heat. After checking the windings and controller setup, I got the motor running. The video shows the rotor spinning and coasting to a stop in real time.",
+    details: [
+      "I modelled the assembly in Autodesk Inventor and wound the 36 stator teeth by hand. The rotor carries 42 magnets.",
+      "The next test is to measure output torque before choosing the final reduction ratio for a robot joint.",
+    ],
+    tags: ["Inventor", "BLDC motor", "Bench testing"],
+  },
+  {
     id: "black-mamba",
     title: "Black Mamba",
     category: "Fixed-wing UAV",
@@ -36,11 +64,12 @@ export const roboticsProjects = [
     status: "Prototype · Wicrypt Labs",
     kind: "board",
     description:
-      "Mechanical design and electronics work on a two-axis turret prototype, from gear systems and joints to CAD modelling and simulation.",
+      "At Wicrypt Labs, I designed the mechanical assembly and control board for a two-axis turret. I built a prototype with 3D-printed PLA parts and tested pan and tilt on the bench.",
     details: [
       "Designed and modelled the mechanical assembly in FreeCAD and Autodesk Inventor, including gearing and joints.",
       "Designed a KiCad PCB integrating TMC2209 stepper drivers, a 16-channel servo controller, and Arduino command handling.",
       "Explored simulation and visualisation as part of prototype development.",
+      "Tested the assembly with a FlySky radio and documented the camera test.",
     ],
     tags: ["FreeCAD", "Inventor", "KiCad", "Motion control"],
   },
@@ -78,17 +107,30 @@ export const roboticsProjects = [
     id: "fpv",
     title: "5-inch FPV quadcopter",
     category: "Personal build",
-    status: "In progress · Personal project",
+    status: "Assembly and flight testing · Personal build",
     kind: "drone",
     description:
-      "Building an FPV quadcopter, from flight-controller and ESC integration to the camera, video transmitter, and goggles.",
+      "I assembled a five-inch FPV quadcopter and configured the radio controls. The film covers the workbench setup, a restrained motor test and an outdoor takeoff.",
     details: [
-      "Integrating a Readytosky F4 V3S Plus flight controller with a separate ESC board.",
+      "Paired a ReadyToSky F4 V3S Plus flight controller with a separate electronic speed controller board.",
       "Configured Betaflight and FlySky radio inputs.",
       "Checked receiver response, motor operation, and receiver failsafe behaviour during bench setup.",
-      "Safe flight testing indoors while arming and disarming",
     ],
     tags: ["Betaflight", "FlySky", "FPV", "Bench integration"],
+  },
+  {
+    id: "pandora",
+    title: "Pandora smart meter",
+    category: "Embedded electronics",
+    status: "Design study · Energy monitoring",
+    kind: "board",
+    description:
+      "I’m designing a meter that connects household energy readings to an app. The octagonal enclosure follows the shape of the circuit board.",
+    details: [
+      "The design pairs an STM32 controller with a 120 mm board and a front display.",
+      "I’m exploring separate modules for switching individual lights and sockets. The render shows the enclosure concept.",
+    ],
+    tags: ["STM32", "PCB design", "Enclosure CAD"],
   },
 ];
 
